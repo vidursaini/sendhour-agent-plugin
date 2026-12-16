@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sendhour",
+  "version": "1.0.0",
+  "description": "Schedule and draft social media posts on TikTok, YouTube, Instagram, Threads, Bluesky, X and LinkedIn, find posts going viral in your niche, make photo slideshows and read how your posts did. Sign in with your Sendhour account.",
+  "author": { "name": "Sendhour", "url": "https://sendhour.com" },
+  "homepage": "https://sendhour.com",
+  "repository": "https://github.com/vidursaini/sendhour-agent-plugin",
+  "license": "MIT",
+  "keywords": ["social media", "scheduling", "tiktok", "instagram", "youtube shorts", "content planning", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "sendhour": { "trust": "untrusted" }
+      }
+    },
+    "com.openai": {
+      "interface": {
+        "defaultPrompt": [
+          "Show me my connected social accounts in Sendhour",
+          "What is going viral in my niche on TikTok this week?",
+          "How did my posts do over the last 30 days?"
+        ]
+      }
+    }
+  }
+}
