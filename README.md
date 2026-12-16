@@ -37,6 +37,8 @@ Your agent stores and refreshes the token. No API key or secret goes into your c
 - Show how your accounts and posts did over the last 7, 30 or 90 days.
 - List festivals and important days coming up in your countries, to plan posts around them.
 
+Every tool, with whether it reads, writes or is a sensitive write, is listed in [TOOLS.md](TOOLS.md).
+
 ## Example prompts
 
 - "Show me my connected social accounts in Sendhour."
