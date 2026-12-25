@@ -20,6 +20,7 @@ No API key is needed, and never ask the user for one.
 ## Work with it
 
 1. Call `list_accounts` to see the user's connected social accounts and their ids. If the workspace markets several apps, call `list_apps` and keep each app's posts on its own accounts.
+   - When the user says they added or connected a new account and there is more than one app, map it first. A new account posts for the main app until it is moved. If the user hasn't said which app it is for, ask, then call `move_accounts_to_app`. If they already named the app, move it without asking again. Then check with `list_accounts` that it shows the right app.
 2. To plan what to post, call `search_viral` for public TikTok posts and YouTube Shorts getting far more views than their account usually does. `list_niches` lists the niches it takes. `get_analytics` shows how the user's own posts did.
 3. To make a photo slideshow, agree the slides with the user, call `create_slideshow`, then call `get_slideshow` about every 30 seconds until its status is `ready`. Its `media_ids` go into a post.
 4. To post, use `create_draft` and give the user the `review_url` when they want to check it in Sendhour first. Use `schedule_post` only after the user confirms the text, media, accounts, time and TikTok settings, because a scheduled post goes out without further review.
